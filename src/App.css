@@ -1,0 +1,25 @@
+.app {
+  padding: 20px;
+  font-family: Arial, sans-serif;
+}
+
+.watch-form {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 20px;
+}
+
+.watch-list {
+  display: flex;
+  gap: 16px;
+}
+
+.watch {
+  border: 1px solid black;
+  padding: 10px;
+  text-align: center;
+}
+
+.watch button {
+  float: right;
+}
